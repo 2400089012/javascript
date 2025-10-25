@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Timetable</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      padding: 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+    }
+
+    th, td {
+      border: 1px solid #999;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #4CAF50;
+      color: white;
+    }
+
+    tr:nth-child(even) {
+      background-color: #e9f5e9;
+    }
+
+    tr:hover {
+      background-color: #d0f0d0;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Weekly Timetable</h1>
+
+  <table>
+    <tr>
+      <th>Period</th>
+      <th>1</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+      <th>5</th>
+      <th>6</th>
+      <th>7</th>
+      <th>8</th>
+      <th>9</th>
+      <th>10</th>
+      <th>11</th>
+      <th>12</th>
+    
+    </tr>
+    <tr><td>MONDAY</td><td>DBMS</td><td>DBMS</td><td>MATHS(PB)</td><td>MATHS(PB)</td><td>OOPS</td><td>OOPS</td><td>LUNCH</td><td>FORNT END</td><td>CN</td><td>LINEAR ALGBRA</td><td>LINEAR ALGBRA</td></tr>
+   <tr>
+      <td>TUESDAY</td>
+    <td colspan="12" class="week-off" onclick="toggleColor(this)">
+      <span class="letter">W</span>
+      <span class="letter">E</span>
+      <span class="letter">E</span>
+      <span class="letter">K</span>
+      <div class="off-text">OFF</div>
+    </td>
+  </tr>
+
+
+    <tr><td>WEDNESDAY</td><td>GIT HUB</td><td>GIT  HUB</td><td>COMPUTER NETWORKS</td><td>COMPUTER NETWORKS</td><td>OOPS</td><td>OOPS</td><td>LUNCAH </td><td>--</td><td>DBMS</td><td>CTL</td><td>CTL</td><td></td></tr>
+    <tr><td>THURSDAY</td><td>--</td><td>--</td><td>dbms</td><td>dbms</td><td>opps</td><td>oops</td><td>luanch</td><td>--</td><td>--</td><td>ctl</td><td>ctl</td><td></td></tr>
+    <tr><td>FRIDAY</td><td>--</td><td>--</td><td>dsv</td><td>dsv</td><td>oops</td><td>proablity statices</td><td>proablity statices</td><td>--</td><td>ai</td><td>ai</td><td>--</td><td>--</td></tr>
+    <tr><td>SATURDAY</td><td>dsv</td><td>dsv</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+    <tr><td>SUNDAY</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+
+  </table>
+  <script>
+  function toggleColor(element) {
+    element.classList.toggle("clicked");
+  }
+</script>
+
+
+</body>
+</html>
+
+
+
